@@ -18,7 +18,7 @@ Sito statico (HTML, CSS, JavaScript) della casa vacanze **Urban Retreat** a Pale
 - **Testi in inglese**: in `assets/js/i18n.js` (stessa chiave dell'attributo `data-i18n`).
 - **Foto**: sostituire i file in `assets/img/` mantenendo lo stesso nome (`hero.jpg`, `soggiorno.jpg`, `cucina.jpg`, `camera-1.jpg` … `palermo.jpg`). Consigliato: JPG orizzontali, circa 1600 px di larghezza, sotto i 300 KB.
 - **Email e WhatsApp**: in `assets/js/main.js` (`CONTACT`) e nei link `mailto:` / `wa.me` delle pagine.
-- **Mappa**: in `posizione.html` aggiornare le coordinate (`marker=` e `bbox=`) dell'iframe OpenStreetMap.
+- **Mappa**: in `posizione.html` l'iframe OpenStreetMap è centrato su Via Villa Rosato 5 (`marker=38.16004,13.33107`).
 - **CIN**: sostituire `IT082053XXXXXXXXXX` nel footer di tutte le pagine con il Codice Identificativo Nazionale della struttura (obbligatorio negli annunci).
 
 Da verificare prima della pubblicazione: orari di check-in/out, regole della casa e tempi di percorrenza indicati in `casa.html` e `posizione.html`.
