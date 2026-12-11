@@ -1,6 +1,8 @@
 // I testi italiani sono direttamente nelle pagine HTML.
-// Qui ci sono solo le traduzioni inglesi (chiave = attributo data-i18n).
-window.I18N_EN = {
+// Le altre lingue sono in window.I18N[codice] (chiave = attributo data-i18n):
+// inglese in questo file, ebraico in i18n-he.js, arabo in i18n-ar.js.
+window.I18N = window.I18N || {};
+window.I18N.en = {
   "nav.skip": "Skip to content",
   "nav.home": "Home",
   "nav.house": "The house",
@@ -154,7 +156,8 @@ window.I18N_EN = {
 };
 
 // Testi usati dal modulo di contatto per comporre il messaggio.
-window.I18N_MSG = {
+window.I18N_MSG = window.I18N_MSG || {};
+Object.assign(window.I18N_MSG, {
   it: {
     subject: "Richiesta disponibilità Urban Retreat",
     intro: "Buongiorno, vorrei richiedere la disponibilità per Urban Retreat.",
@@ -173,4 +176,4 @@ window.I18N_MSG = {
     guests: "Guests",
     message: "Message"
   }
-};
+});

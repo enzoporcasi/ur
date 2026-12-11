@@ -5,12 +5,16 @@
   };
 
   var STORAGE_KEY = "ur-lang";
+  var LANGS = ["it", "en", "he", "ar"];
+  var RTL = ["he", "ar"];
 
   function currentLang() {
     var saved = null;
     try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) { /* storage non disponibile */ }
-    if (saved === "it" || saved === "en") return saved;
-    return (navigator.language || "it").toLowerCase().indexOf("it") === 0 ? "it" : "en";
+    if (LANGS.indexOf(saved) !== -1) return saved;
+    var nav = (navigator.language || "it").toLowerCase().slice(0, 2);
+    if (nav === "iw") nav = "he";
+    return LANGS.indexOf(nav) !== -1 ? nav : "en";
   }
 
   // Sostituisce i testi: l'originale italiano viene salvato la prima volta per poter tornare indietro.
@@ -19,12 +23,14 @@
     if (el.dataset[store] === undefined) {
       el.dataset[store] = attr ? (el.getAttribute(attr) || "") : el.innerHTML;
     }
-    var value = lang === "en" && window.I18N_EN[key] !== undefined ? window.I18N_EN[key] : el.dataset[store];
+    var dict = window.I18N[lang] || {};
+    var value = lang !== "it" && dict[key] !== undefined ? dict[key] : el.dataset[store];
     if (attr) el.setAttribute(attr, value); else el.innerHTML = value;
   }
 
   function applyLang(lang) {
     document.documentElement.lang = lang;
+    document.documentElement.dir = RTL.indexOf(lang) !== -1 ? "rtl" : "ltr";
     document.querySelectorAll("[data-i18n]").forEach(function (el) { swap(el, null, el.dataset.i18n, lang); });
     document.querySelectorAll("[data-i18n-alt]").forEach(function (el) { swap(el, "alt", el.dataset.i18nAlt, lang); });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) { swap(el, "placeholder", el.dataset.i18nPlaceholder, lang); });
@@ -129,7 +135,7 @@
       }
       error.hidden = true;
 
-      var t = window.I18N_MSG[document.documentElement.lang === "en" ? "en" : "it"];
+      var t = window.I18N_MSG[document.documentElement.lang] || window.I18N_MSG.it;
       var lines = [
         t.intro,
         "",

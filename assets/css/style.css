@@ -229,11 +229,11 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 0.7rem 2rem;
 }
-.checklist li { position: relative; padding-left: 1.8rem; }
+.checklist li { position: relative; padding-inline-start: 1.8rem; }
 .checklist li::before {
   content: "";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0.45em;
   width: 1rem;
   height: 0.55rem;
@@ -294,9 +294,10 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
   cursor: pointer;
 }
 .lightbox button:hover { background: var(--accent); }
-.lightbox .lb-close { top: 1rem; right: 1rem; }
-.lightbox .lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
-.lightbox .lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+.lightbox .lb-close { top: 1rem; inset-inline-end: 1rem; }
+.lightbox .lb-prev { inset-inline-start: 1rem; top: 50%; transform: translateY(-50%); }
+.lightbox .lb-next { inset-inline-end: 1rem; top: 50%; transform: translateY(-50%); }
+[dir="rtl"] .lightbox .lb-prev, [dir="rtl"] .lightbox .lb-next { transform: translateY(-50%) scaleX(-1); }
 
 /* Map */
 .map {
@@ -347,5 +348,10 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; }
 .copyright { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 2.5rem; padding-top: 1.5rem; font-size: 0.85rem; }
 
-.skip-link { position: absolute; left: -9999px; }
-.skip-link:focus { left: 1rem; top: 1rem; z-index: 200; background: #fff; padding: 0.5rem 1rem; }
+.skip-link { position: absolute; top: -100px; inset-inline-start: 1rem; z-index: 200; background: #fff; padding: 0.5rem 1rem; }
+.skip-link:focus { top: 1rem; }
+
+/* Arabo ed ebraico (destra-sinistra) */
+[dir="rtl"] body { font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif; font-weight: 700; }
+[dir="rtl"] .eyebrow, [dir="rtl"] .site-footer h3, [dir="rtl"] .card .tag { letter-spacing: 0; text-transform: none; }

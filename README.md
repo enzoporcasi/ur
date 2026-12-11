@@ -1,6 +1,6 @@
 # Urban Retreat – sito vetrina
 
-Sito statico (HTML, CSS, JavaScript) della casa vacanze **Urban Retreat** a Palermo, in italiano e inglese. Non richiede build né server.
+Sito statico (HTML, CSS, JavaScript) della casa vacanze **Urban Retreat** a Palermo, in italiano, inglese, ebraico e arabo. Non richiede build né server.
 
 ## Pagine
 
@@ -15,7 +15,7 @@ Sito statico (HTML, CSS, JavaScript) della casa vacanze **Urban Retreat** a Pale
 ## Come modificare
 
 - **Testi in italiano**: direttamente nei file `.html`.
-- **Testi in inglese**: in `assets/js/i18n.js` (stessa chiave dell'attributo `data-i18n`).
+- **Traduzioni**: inglese in `assets/js/i18n.js`, ebraico in `assets/js/i18n-he.js`, arabo in `assets/js/i18n-ar.js` (stessa chiave dell'attributo `data-i18n`). Ebraico e arabo vengono mostrati da destra a sinistra.
 - **Foto**: sostituire i file in `assets/img/` mantenendo lo stesso nome (`hero.jpg`, `soggiorno.jpg`, `cucina.jpg`, `camera-1.jpg` … `palermo.jpg`). Consigliato: JPG orizzontali, circa 1600 px di larghezza, sotto i 300 KB.
 - **Email e WhatsApp**: in `assets/js/main.js` (`CONTACT`) e nei link `mailto:` / `wa.me` delle pagine.
 - **Mappa**: in `posizione.html` l'iframe OpenStreetMap è centrato su Via Villa Rosato 5 (`marker=38.16004,13.33107`).

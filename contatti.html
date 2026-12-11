@@ -22,7 +22,7 @@
         <a href="posizione.html" data-i18n="nav.location">Posizione</a>
         <a href="contatti.html" class="btn btn-small" aria-current="page" data-i18n="nav.contact">Contatti</a>
         <div class="lang" role="group" aria-label="Lingua / Language">
-          <button type="button" data-lang="it">IT</button><button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="it" lang="it" title="Italiano">IT</button><button type="button" data-lang="en" lang="en" title="English">EN</button><button type="button" data-lang="he" lang="he" title="עברית">עברית</button><button type="button" data-lang="ar" lang="ar" title="العربية">عربي</button>
         </div>
       </nav>
     </div>
@@ -74,8 +74,8 @@
           <h2 data-i18n="contact.direct">Contatto diretto</h2>
           <p data-i18n="contact.direct.text">Preferisci scriverci direttamente? Siamo a tua disposizione.</p>
           <div class="actions">
-            <a class="btn btn-whatsapp" href="https://wa.me/39123456789" target="_blank" rel="noopener">WhatsApp +39 123 456 789</a>
-            <a class="btn btn-outline" href="mailto:germana.porcasi@gmail.com">germana.porcasi@gmail.com</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/39123456789" target="_blank" rel="noopener" dir="ltr">WhatsApp +39 123 456 789</a>
+            <a class="btn btn-outline" href="mailto:germana.porcasi@gmail.com" dir="ltr">germana.porcasi@gmail.com</a>
           </div>
         </aside>
       </div>
@@ -90,18 +90,20 @@
       </div>
       <div>
         <h3 data-i18n="footer.contacts">Contatti</h3>
-        <p><a href="mailto:germana.porcasi@gmail.com">germana.porcasi@gmail.com</a><br>
-        <a href="https://wa.me/39123456789" target="_blank" rel="noopener">WhatsApp +39 123 456 789</a></p>
+        <p><a href="mailto:germana.porcasi@gmail.com" dir="ltr">germana.porcasi@gmail.com</a><br>
+        <a href="https://wa.me/39123456789" target="_blank" rel="noopener" dir="ltr">WhatsApp +39 123 456 789</a></p>
       </div>
       <div>
         <h3 data-i18n="footer.info">Informazioni</h3>
-        <p>Via Villa Rosato 5<br>90146 Palermo (PA)<br>CIN: IT082053XXXXXXXXXX</p>
+        <p><span dir="ltr">Via Villa Rosato 5</span><br><span dir="ltr">90146 Palermo (PA)</span><br><span dir="ltr">CIN: IT082053XXXXXXXXXX</span></p>
       </div>
     </div>
     <p class="container copyright">© <span class="year">2026</span> Urban Retreat</p>
   </footer>
 
   <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/i18n-he.js"></script>
+  <script src="assets/js/i18n-ar.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
