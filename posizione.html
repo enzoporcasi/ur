@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="loc.title">Posizione – Urban Retreat Palermo</title>
+  <meta name="description" content="Dove si trova Urban Retreat a Palermo: distanze da monumenti, spiagge, aeroporto e stazione, e come arrivare.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Urban <span>Retreat</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="menu" class="menu">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="casa.html" data-i18n="nav.house">La casa</a>
+        <a href="galleria.html" data-i18n="nav.gallery">Galleria</a>
+        <a href="posizione.html" aria-current="page" data-i18n="nav.location">Posizione</a>
+        <a href="contatti.html" class="btn btn-small" data-i18n="nav.contact">Contatti</a>
+        <div class="lang" role="group" aria-label="Lingua / Language">
+          <button type="button" data-lang="it">IT</button><button type="button" data-lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="nav.location">Posizione</p>
+        <h1 data-i18n="home.loc.title">Nel cuore di Palermo</h1>
+        <p class="lead" data-i18n="loc.lead">Monumenti, mercati storici e ristoranti a pochi passi; il mare di Mondello a breve distanza. L'indirizzo esatto viene comunicato al momento della prenotazione.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container split">
+        <!-- Aggiornare marker e bbox con le coordinate reali della casa -->
+        <iframe class="map" title="Mappa di Palermo" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=13.3450%2C38.1050%2C13.3800%2C38.1250&amp;layer=mapnik&amp;marker=38.1157%2C13.3615"></iframe>
+        <div>
+          <h2 data-i18n="loc.dist.title">Distanze</h2>
+          <ul class="distances">
+            <li><span>Quattro Canti</span><span data-i18n="loc.walk5">5 min a piedi</span></li>
+            <li><span data-i18n="loc.cathedral">Cattedrale</span><span data-i18n="loc.walk10">10 min a piedi</span></li>
+            <li><span>Teatro Massimo</span><span data-i18n="loc.walk10">10 min a piedi</span></li>
+            <li><span data-i18n="loc.ballaro">Mercato di Ballarò</span><span data-i18n="loc.walk10">10 min a piedi</span></li>
+            <li><span data-i18n="loc.normanni">Palazzo dei Normanni</span><span data-i18n="loc.walk15">15 min a piedi</span></li>
+            <li><span data-i18n="loc.station">Stazione Centrale</span><span data-i18n="loc.walk15">15 min a piedi</span></li>
+            <li><span data-i18n="loc.mondello">Spiaggia di Mondello</span><span data-i18n="loc.car25">25 min in auto</span></li>
+            <li><span data-i18n="loc.airport">Aeroporto Falcone-Borsellino</span><span data-i18n="loc.car35">35 min in auto</span></li>
+          </ul>
+          <p class="form-note mt" data-i18n="loc.note">Tempi indicativi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="loc.how.title">Come arrivare</h2>
+        </div>
+        <div class="cards">
+          <div class="card"><h3 data-i18n="loc.how.plane.title">In aereo</h3><p data-i18n="loc.how.plane.text">Dall'aeroporto Falcone-Borsellino puoi raggiungere il centro in treno, in autobus navetta o in taxi. Su richiesta organizziamo il transfer fino alla porta di casa.</p></div>
+          <div class="card"><h3 data-i18n="loc.how.train.title">In treno o in nave</h3><p data-i18n="loc.how.train.text">La Stazione Centrale e il porto sono facilmente raggiungibili a piedi o con un breve tragitto in taxi.</p></div>
+          <div class="card"><h3 data-i18n="loc.how.car.title">In auto</h3><p data-i18n="loc.how.car.text">Il parcheggio è disponibile in zona (non privato). Ti daremo indicazioni sulle soluzioni più comode e sulle zone a traffico limitato.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2 data-i18n="cta.title">Pronto a prenotare il tuo soggiorno?</h2>
+        <p class="lead" data-i18n="cta.text">Scrivici le date e il numero di ospiti: ti rispondiamo personalmente nel più breve tempo possibile.</p>
+        <div class="actions">
+          <a class="btn" href="contatti.html" data-i18n="cta.availability">Richiedi disponibilità</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand">Urban <span>Retreat</span></p>
+        <p data-i18n="footer.tagline">Casa vacanze nel cuore di Palermo.</p>
+      </div>
+      <div>
+        <h3 data-i18n="footer.contacts">Contatti</h3>
+        <p><a href="mailto:germana.porcasi@gmail.com">germana.porcasi@gmail.com</a><br>
+        <a href="https://wa.me/39123456789" target="_blank" rel="noopener">WhatsApp +39 123 456 789</a></p>
+      </div>
+      <div>
+        <h3 data-i18n="footer.info">Informazioni</h3>
+        <p>Palermo, Sicilia<br>CIN: IT082053XXXXXXXXXX</p>
+      </div>
+    </div>
+    <p class="container copyright">© <span class="year">2026</span> Urban Retreat</p>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

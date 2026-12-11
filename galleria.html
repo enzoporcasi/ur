@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="gallery.title">Galleria – Urban Retreat Palermo</title>
+  <meta name="description" content="Le foto di Urban Retreat, casa vacanze a Palermo: camere, bagni, cucina, soggiorno e balconi.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Urban <span>Retreat</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav id="menu" class="menu">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="casa.html" data-i18n="nav.house">La casa</a>
+        <a href="galleria.html" aria-current="page" data-i18n="nav.gallery">Galleria</a>
+        <a href="posizione.html" data-i18n="nav.location">Posizione</a>
+        <a href="contatti.html" class="btn btn-small" data-i18n="nav.contact">Contatti</a>
+        <div class="lang" role="group" aria-label="Lingua / Language">
+          <button type="button" data-lang="it">IT</button><button type="button" data-lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="nav.gallery">Galleria</p>
+        <h1 data-i18n="gallery.h1">Uno sguardo all'interno</h1>
+        <p class="lead" data-i18n="gallery.lead">Scopri gli ambienti di Urban Retreat. Tocca una foto per ingrandirla.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container gallery" data-lightbox>
+        <button type="button"><img src="assets/img/soggiorno.jpg" alt="Il soggiorno" data-i18n-alt="alt.living" loading="lazy"></button>
+        <button type="button"><img src="assets/img/cucina.jpg" alt="Cucina attrezzata" data-i18n-alt="alt.kitchen" loading="lazy"></button>
+        <button type="button"><img src="assets/img/camera-1.jpg" alt="Camera da letto matrimoniale" data-i18n-alt="alt.bedroom1" loading="lazy"></button>
+        <button type="button"><img src="assets/img/camera-2.jpg" alt="Seconda camera da letto" data-i18n-alt="alt.bedroom2" loading="lazy"></button>
+        <button type="button"><img src="assets/img/camera-3.jpg" alt="Terza camera da letto" data-i18n-alt="alt.bedroom3" loading="lazy"></button>
+        <button type="button"><img src="assets/img/bagno-1.jpg" alt="Primo bagno" data-i18n-alt="alt.bath1" loading="lazy"></button>
+        <button type="button"><img src="assets/img/bagno-2.jpg" alt="Secondo bagno" data-i18n-alt="alt.bath2" loading="lazy"></button>
+        <button type="button"><img src="assets/img/balcone.jpg" alt="Balcone sulla città" data-i18n-alt="alt.balcony" loading="lazy"></button>
+        <button type="button"><img src="assets/img/palermo.jpg" alt="Il centro storico di Palermo" data-i18n-alt="alt.palermo" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2 data-i18n="cta.title">Pronto a prenotare il tuo soggiorno?</h2>
+        <p class="lead" data-i18n="cta.text">Scrivici le date e il numero di ospiti: ti rispondiamo personalmente nel più breve tempo possibile.</p>
+        <div class="actions">
+          <a class="btn" href="contatti.html" data-i18n="cta.availability">Richiedi disponibilità</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Foto">
+    <button type="button" class="lb-close" aria-label="Chiudi">×</button>
+    <button type="button" class="lb-prev" aria-label="Precedente">‹</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button type="button" class="lb-next" aria-label="Successiva">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand">Urban <span>Retreat</span></p>
+        <p data-i18n="footer.tagline">Casa vacanze nel cuore di Palermo.</p>
+      </div>
+      <div>
+        <h3 data-i18n="footer.contacts">Contatti</h3>
+        <p><a href="mailto:germana.porcasi@gmail.com">germana.porcasi@gmail.com</a><br>
+        <a href="https://wa.me/39123456789" target="_blank" rel="noopener">WhatsApp +39 123 456 789</a></p>
+      </div>
+      <div>
+        <h3 data-i18n="footer.info">Informazioni</h3>
+        <p>Palermo, Sicilia<br>CIN: IT082053XXXXXXXXXX</p>
+      </div>
+    </div>
+    <p class="container copyright">© <span class="year">2026</span> Urban Retreat</p>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
